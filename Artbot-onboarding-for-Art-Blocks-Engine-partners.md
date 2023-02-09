@@ -21,7 +21,7 @@ If you want to have a Twitter Bot that posts your mints, you will need to do a f
    a. In the new account, go to Settings > Your account > Account information > Automation > Set up account automation > add your project's twitter account to get the automated tag
 <img width="225" alt="Screenshot 2023-02-09 at 2 18 02 PM" src="https://user-images.githubusercontent.com/18132641/217927594-51224e6d-b70d-4008-ba8a-d4f22a43402d.png">
 
-2. Go to https://developer.twitter.com/en/portal/dashboard and sign up for a developer account USING THE BOT TWITTER ACCOUNT
+2. Go to [the Twitter Developer portal](https://developer.twitter.com/en/portal/dashboard) and sign up for a developer account USING THE BOT TWITTER ACCOUNT
 3. Create a new project, and add an app
 4. Save the API Key and Secret in a secure location
 5. Click on "Keys and tokens" tab at the top
