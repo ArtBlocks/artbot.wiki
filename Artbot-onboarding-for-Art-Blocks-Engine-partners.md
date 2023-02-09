@@ -2,7 +2,7 @@
 Things Engine partners can use Artbot for:
 - Reporting sales/lists to channels in your Discord server
 - Reporting new mints to a channel in your Discord server
-- Reporting new mints on Twitter via a Twitter bot
+- Reporting new mints on Twitter via a Twitter bot (a la (@artblockmints)[https://twitter.com/artblockmints?lang=en]
 
 Things Engine partners can't use Artbot for (yet!):
 - `#?` commands
