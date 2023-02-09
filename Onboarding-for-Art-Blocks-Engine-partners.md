@@ -1,0 +1,27 @@
+Things Engine partners can use Artbot for:
+- Reporting sales/lists to channels in your Discord server
+- Reporting new mints to a channel in your Discord server
+- Reporting new mints on Twitter via a Twitter bot
+
+Things Engine partners can't use Artbot for (yet!):
+- `#?` commands
+
+First things first, have the Discord server owner use the following link to add Artbot to your server: https://discord.com/oauth2/authorize?client_id=794646394420854824&permissions=84992&scope=bot
+
+Assuming that went well, Artbot should be in your server, but has no knowledge of any channels. Make sure it has permission to post in any channels you want it to post in (e.g. #sales-feed, #listing-feed, #new-mints, etc)
+
+Reach out to Grant (grant#6616 on Discord) to help you set up the rest! 
+
+## Twitter Bot instructions
+If you want to have a Twitter Bot that posts your mints, you will need to do a few extra setup steps:
+1. Make the twitter account for the bot (note: you will need to provide a email and phone number to proceed)
+   a. In the new account, go to Settings > Your account > Account information > Automation > Set up account automation > add your project's twitter account to get the automated tag <img width="225" alt="Screenshot 2023-02-09 at 2 18 02 PM" src="https://user-images.githubusercontent.com/18132641/217927594-51224e6d-b70d-4008-ba8a-d4f22a43402d.png">
+2. Go to https://developer.twitter.com/en/portal/dashboard and sign up for a developer account USING THE BOT TWITTER ACCOUNT
+3. Create a new project, and add an app
+4. Save the API Key and Secret in a secure location
+5. Click on "Keys and tokens" tab at the top
+6. Generate an "Access Token and Secret" for the bot account
+7. Save the access token and secret in a secure location
+8. Reach out to Grant to complete the process!
+
+
