@@ -1,3 +1,4 @@
+## What can Artbot do for me?
 Things Engine partners can use Artbot for:
 - Reporting sales/lists to channels in your Discord server
 - Reporting new mints to a channel in your Discord server
@@ -6,6 +7,7 @@ Things Engine partners can use Artbot for:
 Things Engine partners can't use Artbot for (yet!):
 - `#?` commands
 
+## How to set up Artbot in your Discord server
 First things first, have the Discord server owner use the following link to add Artbot to your server: https://discord.com/oauth2/authorize?client_id=794646394420854824&permissions=84992&scope=bot
 
 Assuming that went well, Artbot should be in your server, but has no knowledge of any channels. Make sure it has permission to post in any channels you want it to post in (e.g. #sales-feed, #listing-feed, #new-mints, etc)
