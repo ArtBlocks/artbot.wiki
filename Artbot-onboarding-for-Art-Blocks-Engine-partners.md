@@ -13,9 +13,15 @@ First things first, have the Discord server owner use the following link to add 
 Assuming that went well, Artbot should be in your server, but has no knowledge of any channels. Make sure it has permission to post in any channels you want it to post in (e.g. #sales-feed, #listing-feed, #new-mints, etc)
 
 ### Getting the channel IDs
-TODO: add this section
+For each channel you want Artbot to post in, you need to get the channel ID
 
-Reach out to Grant (grant#6616 on Discord) to help you set up the rest! 
+First, right click on the channel name, and copy the link
+<img width="309" alt="Screenshot 2023-05-10 at 9 40 47 AM" src="https://github.com/ArtBlocks/artbot/assets/18132641/05bdc605-c524-4bbf-9cf2-7d74b204aef2">
+
+Then, paste the link somewhere and copy the last section of the url - that is the channel ID!
+![image](https://github.com/ArtBlocks/artbot/assets/18132641/a8c16244-6503-4a27-91e5-fd3fe45873a6)
+
+After you have completed the above steps, reach out to Grant (grant#6616 on Discord) with a list of channel IDs and functionality requests to help you set up the rest!
 
 ## Twitter Bot instructions
 If you want to have a Twitter Bot that posts your mints, you will need to do a few extra setup steps:
