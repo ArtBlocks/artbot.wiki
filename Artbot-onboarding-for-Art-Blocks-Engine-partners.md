@@ -16,6 +16,7 @@ Assuming that went well, Artbot should be in your server, but has no knowledge o
 For each channel you want Artbot to post in, you need to get the channel ID
 
 First, right click on the channel name, and copy the link
+
 <img width="309" alt="Screenshot 2023-05-10 at 9 40 47 AM" src="https://github.com/ArtBlocks/artbot/assets/18132641/05bdc605-c524-4bbf-9cf2-7d74b204aef2">
 
 Then, paste the link somewhere and copy the last section of the url - that is the channel ID!
