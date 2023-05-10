@@ -12,6 +12,9 @@ First things first, have the Discord server owner use the following link to add 
 
 Assuming that went well, Artbot should be in your server, but has no knowledge of any channels. Make sure it has permission to post in any channels you want it to post in (e.g. #sales-feed, #listing-feed, #new-mints, etc)
 
+### Getting the channel IDs
+TODO: add this section
+
 Reach out to Grant (grant#6616 on Discord) to help you set up the rest! 
 
 ## Twitter Bot instructions
