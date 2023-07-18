@@ -34,13 +34,15 @@ If you want to have a Twitter Bot that posts your mints, you will need to do a f
 2. Go to [the Twitter Developer portal](https://developer.twitter.com/en/portal/dashboard) and sign up for a developer account USING THE BOT TWITTER ACCOUNT
 3. Create a new project, and add an app
 
-3a. Go into the User Authentication set up and make sure you have the following settings set
+4a. Go into the User Authentication set up and make sure you have the following settings set
 <img width="300" alt="Screenshot 2023-07-18 at 9 52 40 AM" src="https://github.com/ArtBlocks/artbot/assets/18132641/7a7aab87-f58d-47fb-beaa-3c1adb00cb50">
 
-4. Save the API Key and Secret in a secure location
-5. Click on "Keys and tokens" tab at the top
-6. Generate an "Access Token and Secret" for the bot account
-7. Save the access token and secret in a secure location
-8. Reach out to Grant to complete the process!
+4b. Set the Callback URL and Website URL to your platform's site (these fields are required, but aren't used as far as I can tell)
+
+5. Save the API Key and Secret in a secure location
+6. Click on "Keys and tokens" tab at the top
+7. Generate an "Access Token and Secret" for the bot account
+8. Save the access token and secret in a secure location
+9. Reach out to Grant to complete the process!
 
 
