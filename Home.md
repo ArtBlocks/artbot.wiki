@@ -53,5 +53,5 @@ If you want to have a Twitter Bot that posts your mints, you will need to do a f
 
 **OR** if you are feeling extra plucky, you can open the Artbot PR yourself!
 Examples:
-Owen Moore adding a sales channel to his server: https://github.com/ArtBlocks/artbot/pull/468/files
+Owen Moore adding a sales channel to his server: https://github.com/ArtBlocks/artbot/pull/468
 
