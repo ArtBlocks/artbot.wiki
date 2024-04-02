@@ -27,7 +27,7 @@ Then, paste the link somewhere and copy the last section of the url - that is th
 
 After you have completed the above steps, reach out to Grant (grant#6616 on Discord) with a list of channel IDs and functionality requests to help you set up the rest!
 
-## Twitter Bot instructions - DEPRECATED
+<!--## Twitter Bot instructions - DEPRECATED
 
 **TWITTER FUNCTIONALITY IS BROKEN! DISREGARD BELOW (I'm keeping it in case I need it again in the future)**
 
@@ -49,6 +49,6 @@ If you want to have a Twitter Bot that posts your mints, you will need to do a f
 6. Click on "Keys and tokens" tab at the top
 7. Generate an "Access Token and Secret" for the bot account
 8. Save the access token and secret in a secure location
-9. Reach out to Grant to complete the process!
+9. Reach out to Grant to complete the process!-->
 
 
