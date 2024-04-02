@@ -51,7 +51,10 @@ If you want to have a Twitter Bot that posts your mints, you will need to do a f
 8. Save the access token and secret in a secure location
 9. Reach out to Grant to complete the process!-->
 
+
 **OR** if you are feeling extra plucky, you can open the Artbot PR yourself!
+
 Examples:
+
 Owen Moore adding a sales channel to his server: https://github.com/ArtBlocks/artbot/pull/468
 
