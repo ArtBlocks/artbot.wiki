@@ -1,11 +1,13 @@
-# Artbot onboarding for Art Blocks Engine partners
+# Artbot onboarding for Art Blocks Engine partners / Artists
 ## What can Artbot do for me?
-Things Engine partners can use Artbot for:
+Things partners can use Artbot for:
 - Reporting sales/lists to channels in your Discord server
 - Reporting new mints to a channel in your Discord server
-- Reporting new mints on Twitter via a Twitter bot (a la [@artblockmints](https://twitter.com/artblockmints?lang=en))
+- ~~Reporting new mints on Twitter via a Twitter bot (a la [@artblockmints](https://twitter.com/artblockmints?lang=en))~~
+  - Recent changes to Twitter's API has broken this functionality for now
 
-Things Engine partners can't use Artbot for (yet!):
+
+Things partners can't use Artbot for (yet!):
 - `#?` commands
 
 ## How to set up Artbot in your Discord server
@@ -25,7 +27,10 @@ Then, paste the link somewhere and copy the last section of the url - that is th
 
 After you have completed the above steps, reach out to Grant (grant#6616 on Discord) with a list of channel IDs and functionality requests to help you set up the rest!
 
-## Twitter Bot instructions
+## Twitter Bot instructions - DEPRECATED
+
+**TWITTER FUNCTIONALITY IS BROKEN! DISREGARD BELOW (I'm keeping it in case I need it again in the future)**
+
 If you want to have a Twitter Bot that posts your mints, you will need to do a few extra setup steps:
 1. Make the twitter account for the bot (note: you will need to provide a email and phone number to proceed)
 
