@@ -8,7 +8,7 @@ Things you can use Artbot for:
   - Recent changes to Twitter's API has broken this functionality for now
 
 
-Things artists/partners can't use Artbot for (yet!):
+Things you can't use Artbot for (yet!):
 - `#?` commands
 
 ## How to set up Artbot in your Discord server
