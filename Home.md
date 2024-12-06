@@ -1,13 +1,13 @@
 # Artbot onboarding for Art Blocks Engine partners / Artists
 ## What can Artbot do for me?
-Things partners can use Artbot for:
+Things artists/partners can use Artbot for:
 - Reporting sales/lists to channels in your Discord server
 - Reporting new mints to a channel in your Discord server
 - ~~Reporting new mints on Twitter via a Twitter bot (a la [@artblockmints](https://twitter.com/artblockmints?lang=en))~~
   - Recent changes to Twitter's API has broken this functionality for now
 
 
-Things partners can't use Artbot for (yet!):
+Things artists/partners can't use Artbot for (yet!):
 - `#?` commands
 
 ## How to set up Artbot in your Discord server
